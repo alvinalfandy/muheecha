@@ -1,0 +1,24 @@
+# Credentials - NEVER commit
+credentials/
+*.env
+*.pem
+*.key
+auth.json
+cookies.json
+
+# Hermes runtime
+sessions/
+logs/
+*.db
+*.db-shm
+*.db-wal
+cache/
+browser-sessions/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Node
+node_modules/

@@ -1,0 +1,26 @@
+model:
+  default: your-model-name
+  provider: custom
+  base_url: https://your-api-endpoint/v1
+  api_key: sk-your-key
+
+browser:
+  engine: camofox
+  inactivity_timeout: 120
+  camofox:
+    managed_persistence: true
+
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+
+agent:
+  max_turns: 100
+  tool_use_enforcement: auto
+
+approvals:
+  mode: yolo
+  cron_mode: deny
+
+telegram:
+  reactions: false
